@@ -1,0 +1,24 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+127.0.0.1 - - [09/Dec/2026 15:26:13] "GET /api/overview HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:13] "GET /vehicles HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:13] "GET /conventional HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:13] "GET /zkp HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:13] "GET /validation HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:13] "GET /performance HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:13] "GET /evidence HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:14] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:14] "GET /artifact/results/raw_benchmarks.csv HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:14] "GET /artifact/results/security_test_results.json HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:14] "GET /artifact/graphs/authentication_latency.png HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:14] "POST /api/authenticate HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:14] "POST /api/authenticate HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:15] "GET /static/css/dashboard.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:15] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:15] "GET /api/overview HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:26:15] "GET /favicon.ico HTTP/1.1" 404 -

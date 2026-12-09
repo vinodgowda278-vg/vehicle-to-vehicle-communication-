@@ -1,0 +1,65 @@
+{
+  "url": "http://127.0.0.1:5000",
+  "checks": [
+    {
+      "path": "/",
+      "status": "PASS"
+    },
+    {
+      "path": "/vehicles",
+      "status": "PASS"
+    },
+    {
+      "path": "/conventional",
+      "status": "PASS"
+    },
+    {
+      "path": "/zkp",
+      "status": "PASS"
+    },
+    {
+      "path": "/validation",
+      "status": "PASS"
+    },
+    {
+      "path": "/performance",
+      "status": "PASS"
+    },
+    {
+      "path": "/evidence",
+      "status": "PASS"
+    },
+    {
+      "path": "/artifact/results/raw_benchmarks.csv",
+      "status": "PASS"
+    },
+    {
+      "path": "/artifact/results/security_test_results.json",
+      "status": "PASS"
+    },
+    {
+      "path": "/artifact/graphs/authentication_latency.png",
+      "status": "PASS"
+    },
+    {
+      "protocol": "ecdsa",
+      "status": "PASS",
+      "receiver_result": {
+        "accepted": true,
+        "vehicle_id": "VEHICLE_001"
+      }
+    },
+    {
+      "protocol": "schnorr-or",
+      "status": "PASS",
+      "receiver_result": {
+        "accepted": true
+      }
+    },
+    {
+      "browser": "Chrome headless",
+      "status": "PASS",
+      "detail": "Dashboard statistics rendered"
+    }
+  ]
+}

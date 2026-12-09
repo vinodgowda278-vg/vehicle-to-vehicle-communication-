@@ -1,0 +1,551 @@
+{
+  "created_utc": "2026-12-09T09:50:21.811149+00:00",
+  "pytest_exit": 0,
+  "collected": 35,
+  "passed": 35,
+  "failed": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "id": "T01",
+      "description": "authorized conventional",
+      "expected": "Accept",
+      "status": "PASS",
+      "actual": "Accept",
+      "duration_seconds": 0.04,
+      "executions": [
+        {
+          "description": "authorized conventional",
+          "status": "PASS",
+          "seconds": 0.04,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "description": "authorized zkp",
+      "expected": "Accept",
+      "status": "PASS",
+      "actual": "Accept",
+      "duration_seconds": 0.077,
+      "executions": [
+        {
+          "description": "authorized zkp",
+          "status": "PASS",
+          "seconds": 0.077,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "description": "unauthorized vehicle",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.047,
+      "executions": [
+        {
+          "description": "unauthorized vehicle",
+          "status": "PASS",
+          "seconds": 0.047,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "description": "incorrect private key",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.029,
+      "executions": [
+        {
+          "description": "incorrect private key",
+          "status": "PASS",
+          "seconds": 0.029,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "description": "replay",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.028,
+      "executions": [
+        {
+          "description": "replay",
+          "status": "PASS",
+          "seconds": 0.028,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "description": "tampered proof",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.026,
+      "executions": [
+        {
+          "description": "tampered proof",
+          "status": "PASS",
+          "seconds": 0.026,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "description": "modified message",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.052,
+      "executions": [
+        {
+          "description": "modified message",
+          "status": "PASS",
+          "seconds": 0.026,
+          "error": ""
+        },
+        {
+          "description": "modified message",
+          "status": "PASS",
+          "seconds": 0.026,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "description": "forged authority signature",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.034,
+      "executions": [
+        {
+          "description": "forged authority signature",
+          "status": "PASS",
+          "seconds": 0.034,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "description": "expired credential",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.032,
+      "executions": [
+        {
+          "description": "expired credential",
+          "status": "PASS",
+          "seconds": 0.032,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "description": "expired challenge",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.025,
+      "executions": [
+        {
+          "description": "expired challenge",
+          "status": "PASS",
+          "seconds": 0.025,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "description": "revoked vehicle",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.038,
+      "executions": [
+        {
+          "description": "revoked vehicle",
+          "status": "PASS",
+          "seconds": 0.038,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "description": "modified roster",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.028,
+      "executions": [
+        {
+          "description": "modified roster",
+          "status": "PASS",
+          "seconds": 0.028,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "description": "public key without private key",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.048,
+      "executions": [
+        {
+          "description": "public key without private key",
+          "status": "PASS",
+          "seconds": 0.048,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "description": "different receiver",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.029,
+      "executions": [
+        {
+          "description": "different receiver",
+          "status": "PASS",
+          "seconds": 0.029,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "description": "outdated roster",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.039,
+      "executions": [
+        {
+          "description": "outdated roster",
+          "status": "PASS",
+          "seconds": 0.039,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "description": "invalid point",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.027,
+      "executions": [
+        {
+          "description": "invalid point",
+          "status": "PASS",
+          "seconds": 0.027,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "description": "out of range scalar",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.026,
+      "executions": [
+        {
+          "description": "out of range scalar",
+          "status": "PASS",
+          "seconds": 0.026,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "description": "empty proof",
+      "expected": "Reject safely",
+      "status": "PASS",
+      "actual": "Reject safely",
+      "duration_seconds": 0.063,
+      "executions": [
+        {
+          "description": "empty proof",
+          "status": "PASS",
+          "seconds": 0.063,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "description": "malformed packet",
+      "expected": "Reject safely",
+      "status": "PASS",
+      "actual": "Reject safely",
+      "duration_seconds": 0.239,
+      "executions": [
+        {
+          "description": "malformed packet",
+          "status": "PASS",
+          "seconds": 0.068,
+          "error": ""
+        },
+        {
+          "description": "malformed packet",
+          "status": "PASS",
+          "seconds": 0.063,
+          "error": ""
+        },
+        {
+          "description": "malformed packet",
+          "status": "PASS",
+          "seconds": 0.045,
+          "error": ""
+        },
+        {
+          "description": "malformed packet",
+          "status": "PASS",
+          "seconds": 0.063,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "description": "duplicate roster keys",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.051,
+      "executions": [
+        {
+          "description": "duplicate roster keys",
+          "status": "PASS",
+          "seconds": 0.051,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "description": "wrong protocol version",
+      "expected": "Reject",
+      "status": "PASS",
+      "actual": "Reject",
+      "duration_seconds": 0.081,
+      "executions": [
+        {
+          "description": "wrong protocol version",
+          "status": "PASS",
+          "seconds": 0.081,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "description": "concurrent replay",
+      "expected": "At most one accepted",
+      "status": "PASS",
+      "actual": "At most one accepted",
+      "duration_seconds": 0.118,
+      "executions": [
+        {
+          "description": "concurrent replay",
+          "status": "PASS",
+          "seconds": 0.118,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "description": "oversized proof",
+      "expected": "Reject safely",
+      "status": "PASS",
+      "actual": "Reject safely",
+      "duration_seconds": 0.072,
+      "executions": [
+        {
+          "description": "oversized proof",
+          "status": "PASS",
+          "seconds": 0.072,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "description": "no private keys",
+      "expected": "No private key exposure",
+      "status": "PASS",
+      "actual": "No private key exposure",
+      "duration_seconds": 0.037,
+      "executions": [
+        {
+          "description": "no private keys",
+          "status": "PASS",
+          "seconds": 0.037,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "description": "no explicit signer",
+      "expected": "No explicit signer identity",
+      "status": "PASS",
+      "actual": "No explicit signer identity",
+      "duration_seconds": 0.043,
+      "executions": [
+        {
+          "description": "no explicit signer",
+          "status": "PASS",
+          "seconds": 0.043,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T26",
+      "description": "each authorized member",
+      "expected": "Accept",
+      "status": "PASS",
+      "actual": "Accept",
+      "duration_seconds": 0.047,
+      "executions": [
+        {
+          "description": "each authorized member",
+          "status": "PASS",
+          "seconds": 0.047,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T27",
+      "description": "newly authorized",
+      "expected": "Accept",
+      "status": "PASS",
+      "actual": "Accept",
+      "duration_seconds": 0.047,
+      "executions": [
+        {
+          "description": "newly authorized",
+          "status": "PASS",
+          "seconds": 0.047,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T28",
+      "description": "dashboard",
+      "expected": "Pass",
+      "status": "PASS",
+      "actual": "Pass",
+      "duration_seconds": 0.445,
+      "executions": [
+        {
+          "description": "dashboard",
+          "status": "PASS",
+          "seconds": 0.445,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T29",
+      "description": "independent reference vector",
+      "expected": "Pass",
+      "status": "PASS",
+      "actual": "Pass",
+      "duration_seconds": 0.005,
+      "executions": [
+        {
+          "description": "independent reference vector",
+          "status": "PASS",
+          "seconds": 0.005,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "T30",
+      "description": "reproducibility workflow",
+      "expected": "Pass",
+      "status": "PASS",
+      "actual": "Pass",
+      "duration_seconds": 9.07,
+      "executions": [
+        {
+          "description": "reproducibility workflow",
+          "status": "PASS",
+          "seconds": 9.07,
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "demonstrations": [
+    {
+      "case": "unauthorized",
+      "accepted": false,
+      "reason": "unexpected packet fields"
+    },
+    {
+      "case": "replay",
+      "accepted": false,
+      "reason": "unknown, consumed, or expired challenge"
+    },
+    {
+      "case": "tampered_message",
+      "accepted": false,
+      "reason": "message digest mismatch"
+    },
+    {
+      "case": "invalid_proof",
+      "accepted": false,
+      "reason": "invalid membership proof"
+    },
+    {
+      "case": "revoked",
+      "accepted": false,
+      "reason": "missing, expired, or outdated authorization"
+    },
+    {
+      "case": "expired",
+      "accepted": false,
+      "reason": "unknown, consumed, or expired challenge"
+    },
+    {
+      "case": "modified_roster",
+      "accepted": false,
+      "reason": "The signature is not authentic"
+    }
+  ]
+}

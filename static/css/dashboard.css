@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; font-family: "Segoe UI", system-ui, sans-serif; color: #132c36; background: #eef4f4; }
+body { margin: 0; display: grid; grid-template-columns: 235px minmax(0, 1fr); min-height: 100vh; }
+aside { padding: 34px 18px; background: #102e38; color: #dbeaec; }
+.brand { display: block; padding: 0 10px 34px; font-size: 1.25rem; font-weight: 750; color: white; }
+a { color: #096861; }
+nav a { display: block; color: inherit; padding: 11px 10px; border-radius: 6px; margin-bottom: 4px; text-decoration: none; }
+nav a:hover, nav [aria-current] { background: #21505b; color: white; }
+main { width: min(100%, 1440px); padding: 44px clamp(18px, 4vw, 62px); }
+h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -.045em; }
+h2 { font-size: 1.1rem; margin: 0 0 16px; }
+#status { min-height: 1.4em; color: #83511b; }
+section, figure, .metric { background: white; border: 1px solid #d6e4e4; border-radius: 12px; padding: 21px; margin: 0 0 18px; }
+.stats, .graphs { display: grid; gap: 13px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); }
+.graphs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); }
+.metric strong { display: block; font-size: 1.75rem; color: #0b6459; }
+.flow, form, .actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; }
+.flow { align-items: center; }
+.flow span { background: #e5f4ef; padding: 10px; border-radius: 7px; }
+label { display: grid; gap: 6px; font-size: .9rem; }
+input, select, button { font: inherit; border-radius: 6px; padding: 9px 11px; border: 1px solid #b5caca; }
+button { background: #09675f; color: white; border-color: transparent; cursor: pointer; }
+button:hover { background: #064b45; }
+button:disabled { opacity: .55; cursor: wait; }
+.secondary { margin-top: 15px; }
+table { width: 100%; border-collapse: collapse; text-align: left; white-space: nowrap; }
+td, th { padding: 9px 12px; border-bottom: 1px solid #dfebeb; }
+.table-scroll { overflow-x: auto; }
+pre { padding: 17px; border-radius: 8px; background: #102e38; color: #d8f1ed; max-height: 380px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+img { display: block; width: 100%; }
+.downloads li { margin-bottom: 9px; }
+@media (max-width: 720px) { body { display: block; } aside { padding: 15px; } .brand { padding-bottom: 10px; } nav { display: flex; flex-wrap: wrap; } main { padding-top: 25px; } }

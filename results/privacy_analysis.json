@@ -1,0 +1,71 @@
+{
+  "ecdsa": {
+    "packets_inspected": 3,
+    "explicit_identity": true,
+    "persistent_credential": true,
+    "signer_public_key": true,
+    "explicit_branch_index": false,
+    "evidence_changed": true,
+    "evidence_fields": [
+      "credential",
+      "signature"
+    ],
+    "private_scalar_visible": false
+  },
+  "schnorr-or": {
+    "packets_inspected": 3,
+    "explicit_identity": false,
+    "persistent_credential": false,
+    "signer_public_key": false,
+    "explicit_branch_index": false,
+    "evidence_changed": true,
+    "evidence_fields": [
+      "proof"
+    ],
+    "private_scalar_visible": false
+  },
+  "roster_body_fields": [
+    "expires",
+    "group",
+    "issued",
+    "keys",
+    "protocol_version",
+    "version"
+  ],
+  "roster_identity_mapping_visible": false,
+  "ideal_uniform_prior_entropy": [
+    {
+      "size": 2,
+      "bits": 1.0
+    },
+    {
+      "size": 5,
+      "bits": 2.321928094887362
+    },
+    {
+      "size": 10,
+      "bits": 3.321928094887362
+    },
+    {
+      "size": 25,
+      "bits": 4.643856189774724
+    },
+    {
+      "size": 50,
+      "bits": 5.643856189774724
+    },
+    {
+      "size": 100,
+      "bits": 6.643856189774724
+    },
+    {
+      "size": 250,
+      "bits": 7.965784284662087
+    },
+    {
+      "size": 500,
+      "bits": 8.965784284662087
+    }
+  ],
+  "scope": "Three local exchanges per protocol; entropy is an upper bound, and transcript variation alone cannot establish unlinkability."
+}

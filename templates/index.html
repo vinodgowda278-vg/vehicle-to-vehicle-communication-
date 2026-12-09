@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ panels[panel] }} · V2V Research</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+<script defer src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</head>
+<body>
+<aside>
+<a class="brand" href="/">V2V Research</a>
+<nav aria-label="Project panels">
+{% for key, label in panels.items() %}
+<a href="{{ url_for('page', panel=key) }}" {% if key == panel %}aria-current="page"{% endif %}>{{ label }}</a>
+{% endfor %}
+</nav>
+</aside>
+<main>
+<header><h1>{{ panels[panel] }}</h1></header>
+<p id="status" role="status"></p>
+{% block content %}{% endblock %}
+</main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-8.4.2, pluggy-1.6.0 -- C:\v2v\.python-runtime\python.exe
+rootdir: C:\v2v\Vehicle-ZKP-Authentication
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 35 items
+
+tests/test_conventional.py::test_T01_authorized_conventional PASSED      [  2%]
+tests/test_conventional.py::test_T04_incorrect_private_key PASSED        [  5%]
+tests/test_conventional.py::test_T08_forged_authority_signature PASSED   [  8%]
+tests/test_conventional.py::test_T09_expired_credential PASSED           [ 11%]
+tests/test_dashboard.py::test_T28_dashboard PASSED                       [ 14%]
+tests/test_privacy.py::test_T24_no_private_keys PASSED                   [ 17%]
+tests/test_privacy.py::test_T25_no_explicit_signer PASSED                [ 20%]
+tests/test_reproduction.py::test_T30_reproducibility_workflow PASSED     [ 22%]
+tests/test_revocation.py::test_T11_revoked_vehicle PASSED                [ 25%]
+tests/test_revocation.py::test_T15_outdated_roster PASSED                [ 28%]
+tests/test_revocation.py::test_T27_newly_authorized PASSED               [ 31%]
+tests/test_security.py::test_T05_replay PASSED                           [ 34%]
+tests/test_security.py::test_T06_tampered_proof[proof-0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000] PASSED [ 37%]
+tests/test_security.py::test_T07_modified_message[ecdsa] PASSED          [ 40%]
+tests/test_security.py::test_T07_modified_message[schnorr-or] PASSED     [ 42%]
+tests/test_security.py::test_T10_expired_challenge PASSED                [ 45%]
+tests/test_security.py::test_T12_modified_roster PASSED                  [ 48%]
+tests/test_security.py::test_T14_different_receiver PASSED               [ 51%]
+tests/test_security.py::test_T16_invalid_point PASSED                    [ 54%]
+tests/test_security.py::test_T17_out_of_range_scalar PASSED              [ 57%]
+tests/test_security.py::test_T18_empty_proof PASSED                      [ 60%]
+tests/test_security.py::test_T19_malformed_packet[broken] PASSED         [ 62%]
+tests/test_security.py::test_T19_malformed_packet[[]] PASSED             [ 65%]
+tests/test_security.py::test_T19_malformed_packet[{"a":1,"a":2}] PASSED  [ 68%]
+tests/test_security.py::test_T19_malformed_packet[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[] PASSED [ 71%]
+tests/test_security.py::test_T20_duplicate_roster_keys PASSED            [ 74%]
+tests/test_security.py::test_T21_wrong_protocol_version PASSED           [ 77%]
+tests/test_security.py::test_T22_concurrent_replay PASSED                [ 80%]
+tests/test_security.py::test_T23_oversized_proof PASSED                  [ 82%]
+tests/test_serialization.py::test_canonical_wire PASSED                  [ 85%]
+tests/test_zkp.py::test_T02_authorized_zkp PASSED                        [ 88%]
+tests/test_zkp.py::test_T03_unauthorized_vehicle PASSED                  [ 91%]
+tests/test_zkp.py::test_T13_public_key_without_private_key PASSED        [ 94%]
+tests/test_zkp.py::test_T26_each_authorized_member PASSED                [ 97%]
+tests/test_zkp.py::test_T29_independent_reference_vector PASSED          [100%]
+
+- generated xml file: C:\v2v\Vehicle-ZKP-Authentication\results\logs\pytest.xml -
+============================= 35 passed in 11.26s =============================

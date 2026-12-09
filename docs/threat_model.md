@@ -1,0 +1,5 @@
+# Threat model
+
+The authority is trusted to validate enrollment, maintain the mapping to identity, issue honest authorization snapshots and distribute updates. Vehicle keys remain secret and the receiver pins the authority public key. The application assumes current receiver time and freshly distributed state. Tests model observers, missing or incorrect credentials, modification of serialized packets, receiver mismatch, expired data, stale authorization and concurrent duplicate delivery.
+
+The wire experiment studies authentication data disclosure. The sender's network address, radio fingerprint, trajectory, placement and timing can identify a vehicle. The simulator administrator and the authority can access information unavailable to the receiver. Colluding members and unequal priors can reduce effective anonymity. Authorized vehicles can send false alerts, and a live relay may forward a current valid challenge and response. Receiver locks and challenge expiry cover local duplicate consumption. System availability, flooding resistance, network transport and side channels are outside the tested scope.

@@ -1,0 +1,75 @@
+[
+  {
+    "protocol": "ecdsa",
+    "challenge": {
+      "expires": 1796809851995666300,
+      "group": "v2v-research",
+      "message_digest": "a0a37e38658095eb1ad75db18f47ae767e140bf8a35b5624ec6b7c2dabb8c8a8",
+      "nonce": "0609b145128d024f332ea468129f9a4bc53aecc64523d039ba5136e7eb810dae",
+      "protocol": "ecdsa",
+      "protocol_version": 1,
+      "receiver": "RSU-NORTH",
+      "roster_digest": "3ba1c9e09ff53e79a74e2a0292d4b1cc01bbb990c8f64823587d5e4f8e2b9db6",
+      "roster_version": 2
+    },
+    "evidence": {
+      "credential": {
+        "body": {
+          "expires": 1796896221977037300,
+          "id": "VEHICLE_001",
+          "issued": 1796809821977037300,
+          "key": "02d36958e6f51356a56962e39bd3bba0f9de208d27aa1405e91d469ab9ccb50547",
+          "serial": "37270901e4cbe808eeb692b311570e53"
+        },
+        "signature": "8803b0071c7e6b2964ab87168d6affd1e10d3e00e45e3d2e1f3e21bdcf5ea99098c59d9b57018488352a89dcb2823742cee8d9b5832e787f8563c9ac16a9432c"
+      },
+      "signature": "3da9a5a461ba6afc80398e0ef2cc99bebf14f4451fbb584dcf4e064a32336fd3b6f7393a16b05b905f5970ecbec3ae15081cc93dbcc7eaf463ea3f860a608600"
+    },
+    "result": {
+      "accepted": true,
+      "vehicle_id": "VEHICLE_001"
+    },
+    "metrics": {
+      "total_ns": 2768500,
+      "generation_ns": 538400,
+      "verification_ns": 2193200,
+      "cpu_ns": 0,
+      "challenge_bytes": 378,
+      "request_bytes": 952,
+      "response_bytes": 44,
+      "total_bytes": 1374
+    },
+    "group_size": null
+  },
+  {
+    "protocol": "schnorr-or",
+    "challenge": {
+      "expires": 1796809851998495100,
+      "group": "v2v-research",
+      "message_digest": "a0a37e38658095eb1ad75db18f47ae767e140bf8a35b5624ec6b7c2dabb8c8a8",
+      "nonce": "9cf29aa37e5885038b672f90166534ece56ce9e14a85e6e366804fd5d56ac8f6",
+      "protocol": "schnorr-or",
+      "protocol_version": 1,
+      "receiver": "RSU-NORTH",
+      "roster_digest": "8a92fafbecc1341f21b5b424eed221446c472422491a8874e0990ffe14b8d652",
+      "roster_version": 2
+    },
+    "evidence": {
+      "proof": "6bb50e0cdcd9fbf0ca434ef7714aa662b1bba8bf4f0f49a3ce43ca6f61fb34958d3bb973d22fc3a45f67fd1777e49d99d472f801227e7e19d3b8cf5bf4763061dd5167979474534d60b6007917ecbc015172dba50c7acc844573a100dc4add29e9649d2490e943af59512b084e2e95623cecbe35ad3f4c06dc71fc1f1288ba15"
+    },
+    "result": {
+      "accepted": true
+    },
+    "metrics": {
+      "total_ns": 3876500,
+      "generation_ns": 1349300,
+      "verification_ns": 2501500,
+      "cpu_ns": 0,
+      "challenge_bytes": 383,
+      "request_bytes": 717,
+      "response_bytes": 17,
+      "total_bytes": 1117
+    },
+    "group_size": 2
+  }
+]

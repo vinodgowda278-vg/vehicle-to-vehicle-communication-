@@ -1,0 +1,35 @@
+{% extends "index.html" %}
+{% block content %}
+{% if panel == "overview" %}
+<div id="stats" class="stats"></div>
+<section><h2>Authentication flow</h2>
+<div class="flow"><span>Registration authority</span><b>→</b><span>Identity credential or anonymous proof</span><b>→</b><span>Receiver decision</span></div></section>
+<section><h2>Recent authentication activity</h2><ul id="history"></ul></section>
+{% elif panel == "vehicles" %}
+<section><form id="register"><label>Synthetic ID<input name="id" pattern="VEHICLE_[0-9]{3,9}" placeholder="VEHICLE_004" required></label><button>Register vehicle</button></form>
+<button id="refresh" class="secondary">Refresh authorization roster</button><p id="version"></p></section>
+<section><table><thead><tr><th>Vehicle</th><th>State</th><th>Action</th></tr></thead><tbody id="vehicles"></tbody></table></section>
+{% elif panel in ("conventional", "zkp") %}
+<section><h2>Simulator controls</h2><form id="authenticate">
+<input type="hidden" name="protocol" value="{{ 'ecdsa' if panel == 'conventional' else 'schnorr-or' }}">
+<label>Vehicle<select name="id" id="senders" required></select></label>
+<label>Receiver<select name="receiver">{% for receiver in receivers %}<option>{{ receiver }}</option>{% endfor %}</select></label>
+<label>Scenario<select name="scenario">{% for key, message in messages.items() %}<option value="{{ key }}">{{ message }}</option>{% endfor %}</select></label>
+<button>Authenticate</button></form></section>
+<section><h2>Receiver transcript</h2><div id="auth-summary" class="stats"></div><pre id="output">Run an authentication to inspect the transcript.</pre></section>
+{% elif panel == "validation" %}
+<section><p>Each demonstration uses fresh synthetic vehicles and a local receiver.</p><div class="actions">
+{% for case in cases %}<button data-case="{{ case }}">{{ case.replace("_", " ").capitalize() }}</button>{% endfor %}</div>
+<pre id="output">Select a validation case.</pre></section>
+{% elif panel == "performance" %}
+<section><h2>Measured comparison</h2><div class="table-scroll"><table id="comparison"></table></div></section>
+<div class="graphs">{% for graph in graphs %}<figure><a href="{{ url_for('artifact', area='graphs', name=graph) }}"><img loading="lazy" src="{{ url_for('artifact', area='graphs', name=graph) }}" alt="{{ graph.replace('_', ' ').replace('.png', '') }}"></a></figure>{% endfor %}</div>
+<section><h2>Receiver validation</h2><ul id="validation-results"></ul></section>
+{% else %}
+{% for area, entries in artifacts.items() %}
+<section><h2>{{ 'Experimental records' if area == 'results' else 'Research documentation' }}</h2>
+<ul class="downloads">{% for name in entries %}<li><a href="{{ url_for('artifact', area=area, name=name) }}">{{ name.replace("_", " ") }}</a></li>{% endfor %}</ul></section>
+{% endfor %}
+<section><h2>Experimental figures</h2><ul class="downloads">{% for graph in graphs %}<li><a href="{{ url_for('artifact', area='graphs', name=graph) }}">{{ graph.replace('_', ' ') }}</a></li>{% endfor %}</ul></section>
+{% endif %}
+{% endblock %}

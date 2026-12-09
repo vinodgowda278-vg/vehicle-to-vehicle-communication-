@@ -1,0 +1,540 @@
+{
+  "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+  "generated_utc": "2026-12-09T09:55:17.506981+00:00",
+  "source": [
+    {
+      "path": ".gitignore",
+      "size": 62,
+      "sha256": "40d961524fc55d59a042d3e01ef1890dd2591091e4be08b461721a948ab99677",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "app.py",
+      "size": 4139,
+      "sha256": "59dfc16a916282ac7d0e3a5865ae7cc5371748b7794713484557b21a00f57572",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "benchmarks/__init__.py",
+      "size": 59,
+      "sha256": "0b79ec0d7692679c074cbd5c1077492a7479062c7c2e2b75231fc03e23476eb1",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "benchmarks/analyze_results.py",
+      "size": 6587,
+      "sha256": "21d19af34fbe1f0688a0a2219711d20baab616b567f5cde2373cd63c992d6190",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "benchmarks/run_benchmarks.py",
+      "size": 6379,
+      "sha256": "5fee49d3f689a107b7a1a61c37db2701c05348498b24dad6fe387507212910f2",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "config.py",
+      "size": 229,
+      "sha256": "70a08e96beadb8b638f742c854c71f33cf896aed077a9475bd19a66b84168dc5",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/__init__.py",
+      "size": 78,
+      "sha256": "ef7829a53fef62642739b825ab5467060e0ca1328129ac22d3de51b27c78dff3",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/authority.py",
+      "size": 5292,
+      "sha256": "60e98134d22957b386d2d23df463912c27612c01c9de668fbc1f1969df0bdb5f",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/conventional_auth.py",
+      "size": 836,
+      "sha256": "2624a2080ca9d0a51a1f7033f466290636c2403dd6ca4b2ac506cd29365c1919",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/crypto_utils.py",
+      "size": 1502,
+      "sha256": "59fba6bfd2a029d3fa891cb391659d61c2a57be285fdd92bd233b5525746dc07",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/database.py",
+      "size": 2246,
+      "sha256": "47b7914762072d03e6e88ce6fca755f42850938623bd3dfe648d2412a7f9df7b",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/receiver.py",
+      "size": 4286,
+      "sha256": "2e470b3f75cd28b2707d2bbdbe9330568472e9b54f65be5737409fcdd5b9be64",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/replay_protection.py",
+      "size": 862,
+      "sha256": "ce35f07bee9022f0a4f50bf7ff1082e036721c7c0c3f4ad1c5a35f7522525017",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/serialization.py",
+      "size": 1058,
+      "sha256": "712835b3505414898ef787db96596f0e71eb126300104acbc49e07cfbb2277d0",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/vehicle.py",
+      "size": 1702,
+      "sha256": "603aeb7de2f0f8d2340c44b9af2095fcbeb76dfcf0a2237c679aa39ef5507d5f",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "core/zkp_auth.py",
+      "size": 1801,
+      "sha256": "1819bab28f439570a5224edcacc4c160d38adcd0f75c3cd4a759a8941d296356",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "docs/architecture.md",
+      "size": 1510,
+      "sha256": "a7b2ec2adba58abb331cfa83b76dd091ae818a084f15f1b0cfe94d36a7756d28",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "docs/experimental_analysis.md",
+      "size": 937,
+      "sha256": "b2a1be4ebb033b1ee37112cdac40e855e6a063ec0242e12ff6d4d5c08447f510",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "docs/limitations.md",
+      "size": 1240,
+      "sha256": "e4a4b453d1261fa6be61bbc373be17d3b8c62ea39e5a122c7cf13ee4d27af96f",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "docs/literature_review.md",
+      "size": 3449,
+      "sha256": "8bd1a630280d87de93fac00fd100b28db0606ca5d3d134c336c141a39846c89f",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "docs/mathematical_model.md",
+      "size": 1673,
+      "sha256": "1fd3961334763c60f227327ee847d205b8033f21f562540fba284b2db9bd8b4e",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "docs/research_methodology.md",
+      "size": 2433,
+      "sha256": "2cf0d2631774b31148ed3c9e43b4f1c93d48ee84274faf732547879fe646d3a0",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "docs/research_report.md",
+      "size": 7468,
+      "sha256": "e9cf918fed8297a5596656d165ff3d92fa902654a4c6fc29ccae6c451bf0f114",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "docs/threat_model.md",
+      "size": 1119,
+      "sha256": "f46d988c7bd51942ffe59e2f91b7cd096d6afc45f940d39b9b274809ad91e99a",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1153,
+      "sha256": "4846732444103aba4a5168aa09530455036341ec1fdab838f136a50a814c55f3",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "main.py",
+      "size": 567,
+      "sha256": "1215144ded48e0c669614efabfe4775bea309628d2b84c5dfee70369d59d9b81",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "pytest.ini",
+      "size": 43,
+      "sha256": "97b00b3f9c1878e6b01613752bb44e77c857cd5185fdd9ca8e43507a6aa378d5",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "README.md",
+      "size": 2569,
+      "sha256": "e52c243af38fa110ef08912a896db56b07fc2e016e2c34e0103cbb094db5b1fb",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 130,
+      "sha256": "04700ed83d9e7308dff362dae5e5509ebecde7be831f96ec2a13e72c2946ccd1",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "size": 61,
+      "sha256": "da764fbcf44db3b35ef263227876f5ddeba18bd2c4b4b8cfc9fc6bc06b0e1020",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "scripts/run_all.py",
+      "size": 10808,
+      "sha256": "1fca91dccf7775e78a00126306666cb45cbe0a7a7f99d5c33139f3bd30fd6fe1",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "scripts/setup.ps1",
+      "size": 229,
+      "sha256": "8ace912bb7d84ce829a8233c55dc48fccce039933a3fa95c12e27845cd5dfb89",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "scripts/verify_project.py",
+      "size": 6544,
+      "sha256": "c2add19e6b3f20c9168033c3aa12d84163e2c5c319ef5fc0be69d4ac9bc247a8",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "scripts/write_research.py",
+      "size": 7054,
+      "sha256": "d700f3bdfa03cf5c7729c7fff5c41c061eaf33b4e9943847f7d129d882fa5af4",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "simulation/__init__.py",
+      "size": 48,
+      "sha256": "0363a3e1037b71ee2e735bbd363c1114ed398796b3d55b898ec19ca7905fd062",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "simulation/attack_simulator.py",
+      "size": 1858,
+      "sha256": "55dca0c4466cba5cd174111285a964073aee4f70524cfb48f3f253aa919ae05e",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "simulation/network_simulator.py",
+      "size": 4378,
+      "sha256": "f4eb91f72b8931e47218c50d3edca788dfabee25af370d3191f4276c275f3db1",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "simulation/scenarios.py",
+      "size": 275,
+      "sha256": "ad441fbdd12633e3fc6c6470ef4b635e72983d89e70cfd059e7ce857e41813a7",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "static/css/dashboard.css",
+      "size": 2444,
+      "sha256": "17b692f862100fa731b230798be65d91352a5a110a584d3c14cf2fa1e4418bd8",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "static/js/dashboard.js",
+      "size": 5442,
+      "sha256": "dfef39e2943126ce5bf0d0edd7a4d2b244a242610cc6538463103fac030301e1",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "templates/dashboard.html",
+      "size": 3052,
+      "sha256": "4f6ad3c0e299924c41ab60ba4f01c81ee7f07ca874755520012bcc35a466babb",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "templates/index.html",
+      "size": 775,
+      "sha256": "bb7f94b8a076af1e83ea27e654908a08c701a07bf5c10e5a5eafb513b036fd06",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/conftest.py",
+      "size": 584,
+      "sha256": "6fc607e7b60d5ad89dd3f1b307f54ede116bc4035baafb5adc75618ffbc8c7f8",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/test_conventional.py",
+      "size": 1017,
+      "sha256": "54b5449bf1a33070782ddf58557b46237b64fea99d89d35cd9b7b3f1eedefcfc",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/test_dashboard.py",
+      "size": 1252,
+      "sha256": "5808f05806d0a277cddd9e12ac0006405be06fd18fcc28ebf2a52aa9a1629ddf",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/test_privacy.py",
+      "size": 702,
+      "sha256": "20f86e7e211747848618a37010cea3980653e9f843826a22f4540f9cc4a31e41",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/test_reproduction.py",
+      "size": 817,
+      "sha256": "26e277a87043e8b21753b2c8dfb9b1ce9edcc4eb3357994d19fcc2f73c955a24",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/test_revocation.py",
+      "size": 1049,
+      "sha256": "1e46f860f8260472c90bee3a138189a9cf85e8dc3877c3e98a2f0163246c0042",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/test_security.py",
+      "size": 3488,
+      "sha256": "21a788dcbea3a159a894bff9eddb3ad12f01b75816f969d400dea37a27d8b85e",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/test_serialization.py",
+      "size": 421,
+      "sha256": "91d3d6e2cda1eedae1826f0d770ae622f399f8f1bfec63b66db132661f0a7b56",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "tests/test_zkp.py",
+      "size": 2981,
+      "sha256": "ca3881b5a94ae6268c8fa51fe261450c708a159ec35ed2c320380843e7413085",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "benchmark_summary.csv",
+      "size": 12318,
+      "sha256": "e2735e0ab63a5ac32fe461ce2fa5b9163ecdbc10ca21175a90f54d9ed78bf5b8",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "distribution.csv",
+      "size": 1729,
+      "sha256": "d046f07431fba6a45fe79d14fc1453a06f2b237badbf8fbb96793b33b449bbcd",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "environment.json",
+      "size": 1356,
+      "sha256": "43a49d6e80250742f196e8861da0238851ecf240be3ce6e571ffac2fd00ca99e",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/anonymity_tradeoff.png",
+      "size": 92318,
+      "sha256": "2a57c571f6f02c28c37a23e807a132d566167fa02883503e60e6da19d58f2408",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/attack_rejection.png",
+      "size": 100671,
+      "sha256": "df2679b73249f07d2f6f1db6d828a8398a9ad63e9400942ea8e1fefb3d2e96a8",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/authentication_latency.png",
+      "size": 62518,
+      "sha256": "19e03848545674fd00238d6efe45772d39d0ff9a3d111a3b9788e79dae38cf7c",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/authorization_distribution.png",
+      "size": 84201,
+      "sha256": "2b23b2c23ca82b03c0a853e3f27b2149882b90fcb672bf883f02eb7d2d49eb9e",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/communication.png",
+      "size": 63358,
+      "sha256": "3e7603d927d16b2d91478f7b10919e7525540e4452a217f47db144a8d57b3156",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/generation.png",
+      "size": 63387,
+      "sha256": "18eb6ba657b63d0a4b2a24479ab301885a2e60e5043e589d8d91739908e39951",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/latency_scaling.png",
+      "size": 96559,
+      "sha256": "944ce0c851f1315d61e712f6b0df3c46d9c88c6838a2910b3e273e1902ac6b6c",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/legitimate_outcomes.png",
+      "size": 75479,
+      "sha256": "6f1b75c116b8786fa7817d95cda786d39afe21b9443538620f34c62bfc772ec9",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/memory.png",
+      "size": 99313,
+      "sha256": "1482b93182ece7aac4669d318951b9a302536f0626f12fe812141083e94f7904",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/proof_scaling.png",
+      "size": 92274,
+      "sha256": "f28620db939884d3d67faa0b065537fa9d1bdad72bacdb2cd317f7d1397397be",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/verification.png",
+      "size": 63852,
+      "sha256": "e8e88cab594c9e8376d32e73263df2b8ce411265155bfc68cba09dd8cb5e5640",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "graphs/verification_scaling.png",
+      "size": 94753,
+      "sha256": "7ce9d328d8f180b9f455840e566ddec2396826a0232aa0705b29a9ee7ec62795",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "logs/demo.log",
+      "size": 2711,
+      "sha256": "64fd826031d804034fbbfac7cf61de7b1cc3ac489859ed43b1ba9c0019c076a1",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "logs/flask_http.log",
+      "size": 1695,
+      "sha256": "39865108824694fab7e679a9f935cad2bd95f20e5ba22a25f3539aeb4366f03a",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "logs/http_smoke.json",
+      "size": 1253,
+      "sha256": "fcb4089b985cb185c7a2269393dafabe01342016fd3c4e22cc496b394d5de6ea",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "logs/pytest.log",
+      "size": 5035,
+      "sha256": "60760d24d56ef8fa78aa2e26ae91c4bcf4fb973221cf4df6d4bc36507226feb0",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "logs/pytest.xml",
+      "size": 5281,
+      "sha256": "27e0d4e7f1f7b867dbe4154d2a3567c3d2f673b913517dfd2178af5aa2843234",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "memory.csv",
+      "size": 864,
+      "sha256": "b8866765aa945bd95428450f02df13079a3ddb74ea365526752073558b619984",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "privacy_analysis.json",
+      "size": 1525,
+      "sha256": "687dc130b8079372bff4c612c9e49b9386a07a4ac16abac364337710fe195a5e",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "raw_benchmarks.csv",
+      "size": 190433,
+      "sha256": "1eba3c6b811bcb0a9e3e6581baf486e24bbad703ba077aea0efcb7bd2684ba04",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "security_test_results.json",
+      "size": 13083,
+      "sha256": "ca25fdd3ec5fd26ba98f78a2c2735bf6365cf592595cbbec3bf5f5f0b02ca4e3",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    },
+    {
+      "path": "verification_report.md",
+      "size": 2755,
+      "sha256": "c7478d9a8dfa4b88a0fc877c70245305e31f4fc1e1351744c3ccef319c646388",
+      "run_id": "1db92ed3fa0047dd821167c44a599d1a",
+      "generated_utc": "2026-12-09T09:55:17.506981+00:00"
+    }
+  ]
+}
